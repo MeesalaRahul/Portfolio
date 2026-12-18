@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Film Shelf | Discover films</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body><div style="background:#101723;color:white;padding:9px 5%;font: 15px/1.4 system-ui,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:12px"><a href="../index.html#projects" style="color:white;text-decoration:underline">Rahul’s portfolio</a><span>Interactive demo</span></div>
+    <header>
+      <strong><i></i>Film Shelf</strong>
+      <nav>
+        <button id="explore" class="selected">Discover</button><button id="saved">Watchlist</button>
+      </nav>
+    </header>
+    <main>
+      <section id="discovery">
+        <div class="intro">
+          <div class="overline" id="count">Movie finder</div>
+          <h1>What did you love <em>last?</em></h1>
+          <p>Choose a title and explore its closest matches.</p>
+        </div>
+        <div class="picker">
+          <label
+            >Search by title, year or actor<input
+              type="search"
+              id="search"
+              placeholder="Try RRR, Interstellar or Tom Hanks"
+              autocomplete="off" /></label
+          ><button id="random">Surprise me</button>
+        </div>
+        <div id="hits" aria-live="polite"></div>
+        <div id="feature"></div>
+      </section>
+      <div class="bar">
+        <h2 id="heading"></h2>
+        <select id="genre" aria-label="Filter recommendations"></select>
+      </div>
+      <section id="shelf"></section>
+      <button hidden id="more">Show more</button>
+      <details>
+        <summary>Where do these matches come from?</summary>
+        <p>
+          The Python index weights shared genres, cast and curated themes using their frequency.
+          Each score is the cosine similarity of two film vectors. Release dates break ties. This
+          measures shared attributes only. Save films in this browser using the watchlist.
+        </p>
+        <p>
+          Film facts from
+          <a href="https://github.com/servant-42/wikipedia-movie-data">Wikipedia Movie Data</a> by
+          Peter Rust, based on
+          <a href="https://en.wikipedia.org/wiki/Lists_of_American_films">Wikipedia contributors</a
+          >. <a href="DATA-LICENSE.txt">MIT license</a>. Supplemented with Indian and international
+          titles. Coverage varies by country and year.
+        </p>
+      </details>
+    </main>
+    <footer>Film Shelf &nbsp; / &nbsp; Offline catalog · Saved on this device</footer>
+    <script src="catalog.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

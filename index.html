@@ -1,1666 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Rahul Meesala - Software Developer portfolio. Java, Full Stack Development, Machine Learning and AI."
-  >
-
-  <meta
-    name="keywords"
-    content="Rahul Meesala, Java Developer, Full Stack Developer, Software Developer, Machine Learning, AI"
-  >
-
-  <meta name="author" content="Rahul Meesala">
-
-  <meta name="theme-color" content="#0b1020">
-
-  <title>Rahul Meesala | Software Developer</title>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
-</head>
-
-
-<body>
-
-  <!-- Background Effects -->
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
-
-
-  <!-- =========================
-       NAVBAR
-  ========================== -->
-
-  <header class="navbar" id="navbar">
-
-    <a
-      class="brand"
-      href="#home"
-      aria-label="Rahul Meesala home"
-    >
-      <span class="brand-mark">RM</span>
-      <span>Rahul Meesala</span>
-    </a>
-
-
-    <!-- Mobile Menu Button -->
-
-    <button
-      class="menu-toggle"
-      id="menuToggle"
-      aria-label="Open navigation"
-      aria-expanded="false"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-
-    <!-- Navigation -->
-
-    <nav class="nav-links" id="navLinks">
-
-      <a href="#home">Home</a>
-
-      <a href="#about">About</a>
-
-      <a href="#skills">Skills</a>
-
-      <a href="#experience">Experience</a>
-
-      <a href="#projects">Projects</a>
-
-      <a href="#education">Education</a>
-
-      <a href="#certifications">Certifications</a>
-
-      <a href="#contact">Contact</a>
-
-
-      <!-- Theme Toggle -->
-
-      <button
-        class="theme-toggle"
-        id="themeToggle"
-        aria-label="Toggle theme"
-      >
-        ☾
-      </button>
-
-    </nav>
-
-  </header>
-
-
-
-  <!-- =========================
-       MAIN
-  ========================== -->
-
-  <main>
-
-
-    <!-- =========================
-         HERO SECTION
-    ========================== -->
-
-    <section
-      class="hero section"
-      id="home"
-    >
-
-      <div class="hero-content reveal">
-
-
-        <div class="eyebrow">
-
-          <span class="status-dot"></span>
-
-          Open to software development opportunities
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Rahul Meesala, software developer working with React, Node.js and Python. Try four interactive projects and explore his engineering background."
+    />
+    <title>Rahul Meesala — Software Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip navigation</a>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="#home">Rahul Meesala<span>.</span></a>
+        <div class="links" id="nav">
+          <a href="#projects">Work</a><a href="#experience">Experience</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a>
         </div>
-
-
-        <h1>
-
-          Passionate About
-          <span>Web Development and Machine Learning</span>
-
-        </h1>
-
-
-        <p class="hero-subtitle">
-
-          I'm Rahul Meesala, a B.Tech graduate in Artificial Intelligence
-          & Machine Learning with hands-on experience in web development
-          and machine learning.
-
-          I enjoy solving abstract problems, building interactive projects,
-          and working with teams to develop practical solutions.
-
-        </p>
-
-
-        <div class="hero-actions">
-
-
-          <a
-            href="#projects"
-            class="btn btn-primary"
-          >
-            View My Work
-            <span>↗</span>
-          </a>
-
-
-          <a
-            href="assets/Resume _Rahul.pdf"
-            class="btn btn-secondary"
-            download
-          >
-            Download Resume
-            <span>↓</span>
-          </a>
-
-
-        </div>
-
-
-        <!-- Social Links -->
-
-        <div class="social-row">
-
-
-          <a
-            href="mailto:rahulmeesala18@gmail.com"
-            aria-label="Email Rahul"
-          >
-            Email
-          </a>
-
-
-          <span>•</span>
-
-
-          <a
-            href="https://www.linkedin.com/in/meesala-rahul"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LinkedIn
-          </a>
-
-
-          <span>•</span>
-
-
-          <a
-            href="https://github.com/MeesalaRahul"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
-
-
-        </div>
-
-      </div>
-
-
-
-      <!-- Profile Image -->
-
-      <div class="hero-visual reveal">
-
-
-        <div class="profile-orbit orbit-one"></div>
-
-        <div class="profile-orbit orbit-two"></div>
-
-
-        <div class="profile-card">
-
-
-          <div class="profile-image-wrap">
-
-            <img
-              id="profileImage"
-              src="assets/Profiles.jpeg"
-              alt="Rahul Meesala profile photo"
-              onerror="this.src='assets/profiles.jpg'; this.onerror=null;"
-            >
-
-          </div>
-
-
-          <div class="profile-card-info">
-
-            <strong>
-              Rahul Meesala
-            </strong>
-
-            <span>
-              AIML - Graduated
-            </span>
-
-          </div>
-
-
-          <div class="mini-stack">
-
-            <span>Java</span>
-
-            <span>SQL</span>
-
-            <span>AI/ML</span>
-
-          </div>
-
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         ABOUT
-    ========================== -->
-
-    <section
-      class="section"
-      id="about"
-    >
-
-
-      <div class="section-heading reveal">
-
-
-        <span class="section-number">
-          01
-        </span>
-
-
+        <button id="theme" aria-label="Switch theme">Light mode</button
+        ><button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section id="home">
         <div>
-
-          <p class="section-kicker">
-            About me
+          <small>Software developer</small>
+          <h1>Hi, I’m <span>Rahul.</span></h1>
+          <p>
+            I build web apps and machine learning tools. My work ranges from tracking daily expenses to
+            finding the next film to watch.
           </p>
-
-
-          <h2>
-            Turning ideas into practical solutions.
-          </h2>
-
+          <div class="actions">
+            <a class="primary" href="#projects">Explore my work</a
+            ><a href="assets/Rahul_Meesala_Resume.pdf" download>Download resume</a>
+          </div>
         </div>
-
-
-      </div>
-
-
-
-      <div class="about-grid">
-
-
-        <div class="about-copy reveal">
-
-
-          <p class="large-copy">
-
-            I am a recent B.Tech graduate in
-            <strong>
-              Artificial Intelligence & Machine Learning
-            </strong>
-            with a strong interest in software development.
-
-          </p>
-
-
-          <p>
-
-            During my academic journey, I developed hands-on experience
-            in Java, Data Structures & Algorithms, SQL, web development,
-            machine learning and deep learning.
-
-            I enjoy building applications that combine clean user
-            experiences with practical backend logic.
-
-          </p>
-
-
-          <br>
-
-
-          <p>
-
-            Through internships and academic projects, I have worked
-            on full-stack applications, data science solutions,
-            AI-based systems, disease prediction and music genre
-            classification.
-
-            I am currently looking for an opportunity where I can
-            start my professional career, contribute to real-world
-            projects and continuously grow as a software developer.
-
-          </p>
-
-
-        </div>
-
-
-
-        <!-- Statistics -->
-
-        <div class="stats-grid reveal">
-
-
-          <div class="stat-card">
-
-            <strong>
-              8.74
-            </strong>
-
-            <span>
-              B.Tech CGPA
-            </span>
-
-          </div>
-
-
-          <div class="stat-card">
-
-            <strong>
-              80
-            </strong>
-
-            <span>
-              Percentage
-            </span>
-
-          </div>
-
-
-          <div class="stat-card">
-
-            <strong>
-              2
-            </strong>
-
-            <span>
-              Internship Experiences
-            </span>
-
-          </div>
-
-
-          <div class="stat-card">
-
-            <strong>
-              4
-            </strong>
-
-            <span>
-              Featured Projects
-            </span>
-
-          </div>
-
-
-        </div>
-
-
-      </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         SKILLS
-    ========================== -->
-
-    <section
-      class="section"
-      id="skills"
-    >
-
-
-      <div class="section-heading reveal">
-
-
-        <span class="section-number">
-          02
-        </span>
-
-
-        <div>
-
-          <p class="section-kicker">
-            Technical skills
-          </p>
-
-
-          <h2>
-            A toolkit built for software and AI.
-          </h2>
-
-        </div>
-
-
-      </div>
-
-
-
-      <div class="skills-grid">
-
-
-        <!-- Languages -->
-
-        <article class="skill-card reveal">
-
-          <span class="skill-icon">
-            01
-          </span>
-
-
-          <h3>
-            Languages
-          </h3>
-
-
-          <div class="tag-list">
-
-            <span>Java</span>
-
-            <span>Python Basics</span>
-
-            <span>C</span>
-
-          </div>
-
-        </article>
-
-
-
-        <!-- Web -->
-
-        <article class="skill-card reveal">
-
-          <span class="skill-icon">
-            02
-          </span>
-
-
-          <h3>
-            Web Technologies
-          </h3>
-
-
-          <div class="tag-list">
-
-            <span>HTML</span>
-
-            <span>CSS</span>
-
-            <span>JavaScript</span>
-
-            <span>React.js</span>
-
-          </div>
-
-        </article>
-
-
-
-        <!-- Database -->
-
-        <article class="skill-card reveal">
-
-          <span class="skill-icon">
-            03
-          </span>
-
-
-          <h3>
-            Database & Backend
-          </h3>
-
-
-          <div class="tag-list">
-
-            <span>MySQL</span>
-
-            <span>MongoDB</span>
-
-            <span>Node.js</span>
-
-            <span>Express.js</span>
-
-            <span>Oracle</span>
-
-          </div>
-
-        </article>
-
-
-
-        <!-- AI -->
-
-        <article class="skill-card reveal">
-
-          <span class="skill-icon">
-            04
-          </span>
-
-
-          <h3>
-            AI & Data
-          </h3>
-
-
-          <div class="tag-list">
-
-            <span>Machine Learning</span>
-
-            <span>Deep Learning</span>
-
-            <span>scikit-learn</span>
-
-            <span>Pandas</span>
-
-            <span>NumPy</span>
-
-          </div>
-
-        </article>
-
-
-      </div>
-
-
-
-      <!-- Coursework -->
-
-      <div class="course-strip reveal">
-
-        <span>
-          Coursework
-        </span>
-
-
-        <p>
-
-          Java DSA Intermediate · MySQL ·
-          Basics in Machine Learning ·
-          Deep Learning
-
-        </p>
-
-      </div>
-
-
-    </section>
-
-
-
-    <!-- =========================
-         EXPERIENCE
-    ========================== -->
-
-    <section
-      class="section"
-      id="experience"
-    >
-
-
-      <div class="section-heading reveal">
-
-
-        <span class="section-number">
-          03
-        </span>
-
-
-        <div>
-
-          <p class="section-kicker">
-            Experience
-          </p>
-
-
-          <h2>
-            Learning by building.
-          </h2>
-
-        </div>
-
-
-      </div>
-
-
-
-      <div class="timeline">
-
-
-        <!-- Data Science Internship -->
-
-        <article class="timeline-item reveal">
-
-
-          <div class="timeline-marker"></div>
-
-
-          <div class="timeline-date">
-
-            Jun 2024 — Aug 2024
-
-          </div>
-
-
-          <div class="timeline-content">
-
-
-            <span class="company">
-
-              Black Bucks · Remote
-
-            </span>
-
-
-            <h3>
-
-              Data Science Intern
-
-            </h3>
-
-
-            <ul>
-
-              <li>
-
-                Applied data preprocessing,
-                feature engineering and EDA
-                using NumPy & Pandas.
-
-              </li>
-
-
-              <li>
-
-                Built and evaluated machine learning
-                models in scikit-learn, optimizing
-                for predictive accuracy.
-
-              </li>
-
-            </ul>
-
-
-          </div>
-
-
-        </article>
-
-
-
-        <!-- Web Development Internship -->
-
-        <article class="timeline-item reveal">
-
-
-          <div class="timeline-marker"></div>
-
-
-          <div class="timeline-date">
-
-            May 2025 — Jul 2025
-
-          </div>
-
-
-          <div class="timeline-content">
-
-
-            <span class="company">
-
-              Internship
-
-            </span>
-
-
-            <h3>
-
-              Web Development Intern —
-              MERN Stack
-
-            </h3>
-
-
-            <ul>
-
-              <li>
-
-                Developed a full-stack Expense Tracker
-                application using MongoDB, Express.js,
-                React.js and Node.js.
-
-              </li>
-
-
-              <li>
-
-                Built a responsive interface using
-                HTML, CSS and JavaScript.
-
-              </li>
-
-            </ul>
-
-
-          </div>
-
-
-        </article>
-
-
-      </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         PROJECTS
-    ========================== -->
-
-    <section
-      class="section"
-      id="projects"
-    >
-
-
-      <div class="section-heading reveal">
-
-
-        <span class="section-number">
-          04
-        </span>
-
-
-        <div>
-
-          <p class="section-kicker">
-            Selected projects
-          </p>
-
-
-          <h2>
-            Projects that show how I think.
-          </h2>
-
-        </div>
-
-
-      </div>
-
-
-
-      <div class="projects-grid">
-
-
-
-        <!-- PROJECT 1 -->
-
-        <article
-          class="project-card project-featured reveal"
-        >
-
-
-          <div class="project-top">
-
-
-            <span class="project-index">
-              01
-            </span>
-
-
-            <span class="project-type">
-              AI · Edge Computing
-            </span>
-
-
-          </div>
-
-
-
-          <h3>
-
-            Smart Server Selection
-            Using Hybrid AI
-
-          </h3>
-
-
-          <p>
-
-            Built a Hybrid AI model to select
-            the best nearby edge server for task
-            execution based on latency and
-            resource availability.
-
-          </p>
-
-
-          <p>
-
-            Reduced response time by intelligently
-            choosing the optimal server while
-            maintaining data privacy and improving
-            overall system efficiency.
-
-          </p>
-
-
-
-          <div class="project-tags">
-
-            <span>Python</span>
-
-            <span>Machine Learning</span>
-
-            <span>AI</span>
-
-            <span>Edge Computing</span>
-
-          </div>
-
-
-
-          <a
-            class="project-link"
-            href="https://github.com/MeesalaRahul"
-            target="_blank"
-            rel="noopener noreferrer"
-            
-          >
-
-            Project Link
-
-            <span>↗</span>
-
-          </a>
-
-
-        </article>
-
-
-
-        <!-- PROJECT 2 -->
-
-        <article
-          class="project-card reveal"
-        >
-
-
-          <div class="project-top">
-
-
-            <span class="project-index">
-              02
-            </span>
-
-
-            <span class="project-type">
-              Full Stack
-            </span>
-
-
-          </div>
-
-
-
-          <h3>
-
-            Online Car Rental Portal
-
-          </h3>
-
-
-          <p>
-
-            Designed a responsive rental platform
-            with authentication, booking and
-            pricing modules.
-
-          </p>
-
-
-          <p>
-
-            Enhanced RESTful APIs, integrated
-            payments and optimized database queries.
-
-          </p>
-
-
-
-          <div class="project-tags">
-
-            <span>HTML</span>
-
-            <span>CSS</span>
-
-            <span>JavaScript</span>
-
-            <span>React.js</span>
-
-            <span>Node.js</span>
-
-            <span>Express.js</span>
-
-            <span>MongoDB</span>
-
-          </div>
-
-
-
-          <a
-            class="project-link"
-            href="https://github.com/MeesalaRahul/Car-Rental"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-
-            Project Link
-
-            <span>↗</span>
-
-          </a>
-
-
-        </article>
-
-
-
-        <!-- PROJECT 3 -->
-
-        <article
-          class="project-card reveal"
-        >
-
-
-          <div class="project-top">
-
-
-            <span class="project-index">
-              03
-            </span>
-
-
-            <span class="project-type">
-              ML · Deep Learning
-            </span>
-
-
-          </div>
-
-
-
-          <h3>
-
-            Heart Disease Prediction &
-            Music Genre Classification
-
-          </h3>
-
-
-          <p>
-
-            Built a Random Forest Classifier
-            with 85% accuracy on the UCI Heart
-            Disease dataset using feature selection
-            and tuning.
-
-          </p>
-
-
-          <p>
-
-            Expanded a CNN-based model for
-            real-time music genre classification
-            with optimized training.
-
-          </p>
-
-
-
-          <div class="project-tags">
-
-            <span>Python</span>
-
-            <span>scikit-learn</span>
-
-            <span>Pandas</span>
-
-            <span>Matplotlib</span>
-
-            <span>Seaborn</span>
-
-          </div>
-
-
-
-          <a
-            class="project-link"
-            href="https://github.com/MeesalaRahul/Cancer_Detection"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-
-            Project Link
-
-            <span>↗</span>
-
-          </a>
-
-
-        </article>
-
-
-
-        <!-- PROJECT 4 -->
-
-        <article
-          class="project-card reveal"
-        >
-
-
-          <div class="project-top">
-
-
-            <span class="project-index">
-              04
-            </span>
-
-
-            <span class="project-type">
-              Full Stack
-            </span>
-
-
-          </div>
-
-
-
-          <h3>
-
-            Expense Tracker Application
-
-          </h3>
-
-
-          <p>
-
-            Developed during the MERN Stack
-            internship as a full-stack application
-            for tracking income and expenses with
-            a responsive interface.
-
-          </p>
-
-
-
-          <div class="project-tags">
-
-            <span>MongoDB</span>
-
-            <span>Express.js</span>
-
-            <span>React.js</span>
-
-            <span>Node.js</span>
-
-            <span>HTML</span>
-
-            <span>CSS</span>
-
-            <span>JavaScript</span>
-
-          </div>
-
-
-
-          <a
-            class="project-link"
-            href="https://expense-tracker-frontend-h5nu.onrender.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-
-            Live Project
-
-            <span>↗</span>
-
-          </a>
-
-
-        </article>
-
-
-      </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         EDUCATION
-    ========================== -->
-
-    <section
-      class="section"
-      id="education"
-    >
-
-
-      <div class="section-heading reveal">
-
-
-        <span class="section-number">
-          05
-        </span>
-
-
-        <div>
-
-          <p class="section-kicker">
-            Education
-          </p>
-
-
-          <h2>
-            Academic foundation.
-          </h2>
-
-        </div>
-
-
-      </div>
-
-
-
-      <div class="education-list">
-
-
-        <!-- B.Tech -->
-
-        <article
-          class="education-card reveal"
-        >
-
-
-          <div class="education-year">
-
-            2022 — 2026
-
-          </div>
-
-
+        <figure><img src="assets/Profiles.jpeg" alt="Rahul Meesala" width="1060" height="1260" /></figure>
+      </section>
+      <section id="projects">
+        <div class="section-top">
           <div>
-
-
-            <h3>
-
-              SRKR Engineering College
-
-            </h3>
-
-
-            <p>
-
-              B.Tech — Artificial Intelligence
-              & Machine Learning
-
-            </p>
-
-
-            <span class="highlight">
-
-              CGPA: 8.74
-
-            </span>
-
-
+            <small>Project portfolio</small>
+            <h2>Selected work</h2>
           </div>
-
-
-          <span class="location">
-
-            Bhimavaram
-
-          </span>
-
-
-        </article>
-
-
-
-        <!-- Intermediate -->
-
-        <article
-          class="education-card reveal"
-        >
-
-
-          <div class="education-year">
-
-            2020 — 2022
-
+          <div class="filters" aria-label="Filter projects">
+            <button aria-pressed="true" data-filter="all">All work</button
+            ><button aria-pressed="false" data-filter="web">Web apps</button
+            ><button aria-pressed="false" data-filter="ml">Machine learning</button>
           </div>
-
-
-          <div>
-
-
-            <h3>
-
-              Narayana Junior College
-
-            </h3>
-
-
-            <p>
-
-              Intermediate (MPC)
-
-            </p>
-
-
-            <span class="highlight">
-
-              Score: 981/1000
-
-            </span>
-
-
-          </div>
-
-
-          <span class="location">
-
-            Visakhapatnam
-
-          </span>
-
-
-        </article>
-
-
-      </div>
-
-    </section>
-
-
-
-    <!-- =========================
-         CERTIFICATIONS
-    ========================== -->
-
-    <section
-      class="section"
-      id="certifications"
-    >
-
-
-      <div class="section-heading reveal">
-
-
-        <span class="section-number">
-          06
-        </span>
-
-
-        <div>
-
-          <p class="section-kicker">
-            Certifications
-          </p>
-
-
-          <h2>
-            Continuous learning.
-          </h2>
-
         </div>
-
-
-      </div>
-
-
-
-      <div class="cert-grid">
-
-
-        <article class="cert-card reveal">
-
-
-          <span>
-            01
-          </span>
-
-
-          <h3>
-
-            Introduction to Machine Learning
-
-          </h3>
-
-
-          <p>
-            NPTEL
-          </p>
-
-
-        </article>
-
-
-
-        <article class="cert-card reveal">
-
-
-          <span>
-            02
-          </span>
-
-
-          <h3>
-            Java
-          </h3>
-
-
-          <p>
-            SCALER TOPICS
-          </p>
-
-
-        </article>
-
-
-
-        <article class="cert-card reveal">
-
-
-          <span>
-            03
-          </span>
-
-
-          <h3>
-            DSA using Java
-          </h3>
-
-
-          <p>
-            SCALER TOPICS
-          </p>
-
-
-        </article>
-
-
-      </div>
-
-
-    </section>
-
-
-
-    <!-- =========================
-         CONTACT
-    ========================== -->
-
-    <section
-      class="section contact-section"
-      id="contact"
-    >
-
-
-      <div class="contact-card reveal">
-
-
-        <div>
-
-
-          <span class="section-kicker">
-            Let's connect
-          </span>
-
-
-          <h2>
-
-            Have an opportunity
-            or a project in mind?
-
-          </h2>
-
-
-          <p>
-
-            I'm currently looking for an opportunity
-            where I can begin my professional career,
-            contribute to real-world projects, learn
-            from experienced professionals and grow
-            as a software developer.
-
-          </p>
-
-
-          <br>
-
-
-          <p>
-
-            <strong>Email:</strong>
-            rahulmeesala18@gmail.com
-
-          </p>
-
-
-          <p>
-
-            <strong>Phone:</strong>
-            +91 9030418708
-
-          </p>
-
-
+        <div class="grid">
+          <article data-topic="web">
+            <div class="visual ledger">
+              <div class="sample">
+                <div class="donut"></div>
+                <div><b>Monthly balance</b><strong>₹33,785</strong><span>Income &amp; expenses</span></div>
+              </div>
+            </div>
+            <div class="caption">
+              <small>React · Express · SQLite</small>
+              <h3>Ledger</h3>
+              <p>
+                Record transactions, filter by date and see which categories account for the most spending.
+                Export a filtered list as a spreadsheet-ready CSV.
+              </p>
+              <a class="launch" href="expenses/index.html">Open demo</a>
+            </div>
+          </article>
+          <article data-topic="web">
+            <div class="visual car">
+              <div><b>Tripdesk</b><span>Self-drive rentals</span></div>
+            </div>
+            <div class="caption">
+              <small>React · Node.js · SQLite</small>
+              <h3>Car rental portal</h3>
+              <p>
+                Choose from 23 vehicles across seven cities, sign in with a one-time code and
+                reserve a car with a simulated payment.
+              </p>
+              <a class="launch" href="cars/index.html">Open demo</a>
+            </div>
+          </article>
+          <article data-topic="ml">
+            <div class="visual film">
+              <div>Arrival</div>
+              <div>Interstellar</div>
+              <div>Contact</div>
+            </div>
+            <div class="caption">
+              <small>Python · Cosine similarity</small>
+              <h3>Film Shelf</h3>
+              <p>
+                Search over 35,000 movies by title, actor or year. See your pick alongside similar
+                movies and save favorites to a watchlist.
+              </p>
+              <a class="launch" href="films/index.html">Open demo</a>
+            </div>
+          </article>
+          <article data-topic="ml">
+            <div class="visual lab">
+              <div><b>Liver health</b><span>Visit planner</span></div>
+              <div class="graph" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="caption">
+              <small>Python · scikit-learn · Flask</small>
+              <h3>Liver health visit planner</h3>
+              <p>
+                Prepare for a medical visit, explore population statistics and organize care costs.
+                A separate simulation explores fictional data with two random forests.
+              </p>
+              <a class="launch" href="cohorts/index.html">Open demo</a>
+            </div>
+          </article>
         </div>
-
-
-
-        <!-- Contact Form -->
-
-        <form id="contactForm">
-
-
-          <div class="form-row">
-
-
-            <label>
-
-              Name
-
-
-              <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Your name"
-                required
-              >
-
-
-            </label>
-
-
-
-            <label>
-
-              Email
-
-
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="you@example.com"
-                required
-              >
-
-
-            </label>
-
-
-          </div>
-
-
-
-          <label>
-
-            Message
-
-
-            <textarea
-              id="message"
-              name="message"
-              rows="5"
-              placeholder="Tell me about the opportunity..."
-              required
-            ></textarea>
-
-
-          </label>
-
-
-
-          <button
-            class="btn btn-primary"
-            type="submit"
-          >
-
-            Send Message
-
-            <span>↗</span>
-
-          </button>
-
-
-
-          <p class="form-note">
-
-            This opens your email client
-            with a pre-filled message.
-
-          </p>
-
-
-        </form>
-
-
-      </div>
-
-
-    </section>
-
-
-  </main>
-
-
-
-  <!-- =========================
-       FOOTER
-  ========================== -->
-
-  <footer class="footer">
-
-
-    <div>
-
-
-      <strong>
-        Rahul Meesala
-      </strong>
-
-
-      <span>
-        Software Developer · AI/ML Enthusiast
-      </span>
-
-
-    </div>
-
-
-
-    <p>
-
-      ©
-      <span id="year"></span>
-      Rahul Meesala.
-
-      Built with HTML, CSS & JavaScript.
-
-    </p>
-
-
-
-    <a
-      href="#home"
-      class="back-top"
-    >
-
-      Back to top ↑
-
-    </a>
-
-
-  </footer>
-
-
-
-  <!-- Toast -->
-
-  <div
-    class="toast"
-    id="toast"
-    role="status"
-  ></div>
-
-
-
-  <!-- JavaScript -->
-
-  <script src="script.js"></script>
-
-</body>
-
+      </section>
+      <section class="split" id="experience">
+        <div>
+          <small>Background</small>
+          <h2>Experience</h2>
+        </div>
+        <div>
+          <article>
+            <small>May – July 2025</small>
+            <h3>Web Development Intern · BlackBuck</h3>
+            <p>
+              I built an expense tracker with React, Express, Node.js and MongoDB. Four endpoints let users
+              create, retrieve, edit and delete transactions.
+            </p>
+          </article>
+          <article>
+            <small>June – August 2024</small>
+            <h3>Data Science Intern · Black Bucks</h3>
+            <p>
+              I used pandas and NumPy to explore data, prepare features and evaluate classification models
+              with scikit-learn.
+            </p>
+          </article>
+          <article>
+            <h3>Technical skills</h3>
+            <p>
+              Java, JavaScript, Python, SQL and C. React, Node.js, Express, REST APIs, MongoDB, MySQL, Oracle,
+              pandas and scikit-learn.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="split" id="education">
+        <div>
+          <small>Academic work</small>
+          <h2>Education</h2>
+        </div>
+        <div>
+          <article>
+            <small>2022 – 2026</small>
+            <h3>SRKR Engineering College</h3>
+            <p>B.Tech in Artificial Intelligence and Machine Learning · CGPA 8.74</p>
+          </article>
+          <article>
+            <h3>Research projects</h3>
+            <p>
+              I built a model to route tasks to edge servers based on latency and available resources. In
+              separate projects I trained a random forest on the UCI Heart Disease dataset with 85% accuracy
+              and worked on real-time music genre classification with a convolutional neural network.
+            </p>
+          </article>
+          <article>
+            <h3>Certifications</h3>
+            <p>
+              Introduction to Machine Learning from NPTEL, and Java and DSA using Java from Scaler Topics.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="contact">
+        <small>Contact</small>
+        <h2>Let’s talk.</h2>
+        <p>I’m open to software development opportunities.</p>
+        <div class="actions">
+          <a href="mailto:rahulmeesala18@gmail.com" class="primary">rahulmeesala18@gmail.com</a
+          ><button id="copy">Copy email</button>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">Rahul Meesala &nbsp; / &nbsp; Software Developer</footer>
+    <script src="script.js"></script>
+  </body>
 </html>
