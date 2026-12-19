@@ -2,7 +2,7 @@
 
 The root index.html is the portfolio published with GitHub Pages. The four project directories contain static browser demos. Open index.html directly or run python -m http.server 8094 --bind 127.0.0.1 from this folder.
 
-The portfolio demonstrates Ledger, Tripdesk, Film Shelf and the liver health visit planner. Use fictional inputs. The static rental account and payment flow is simulated and stores demo data on this device. No funds are transferred and no OTP is sent. The visit planner does not diagnose cancer or predict personal outcomes.
+The portfolio demonstrates Ledger, Tripdesk, Film Shelf and the liver health visit planner. Use fictional inputs. Ledger starts each account at zero and saves its encrypted transactions in this browser. Sign in from the same browser profile to reopen a ledger. Clearing site data removes it. The static rental account and payment flow is simulated and stores demo data on this device. No funds are transferred and no OTP is sent. The visit planner does not diagnose cancer or predict personal outcomes.
 
 ## Rebuild the demos
 

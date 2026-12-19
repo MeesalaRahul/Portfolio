@@ -277,7 +277,7 @@ footer {
 .donut {
   width: 90px;
   height: 90px;
-  background: conic-gradient(#126d56 61%, #e7a653 61% 83%, #6587b8 83%);
+  background: #a5d6c2;
   border-radius: 50%;
   border: 0;
   mask: radial-gradient(circle, transparent 48%, black 49%);

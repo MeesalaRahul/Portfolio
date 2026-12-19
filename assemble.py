@@ -78,7 +78,7 @@ class Links(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         for key in ("src", "href"):
-            url = a.get(key, "").split("#")[0]
+            url = a.get(key, "").split("#")[0].split("?")[0]
             if url and ":" not in url:
                 assert (current.parent / url).is_file(), url
 
