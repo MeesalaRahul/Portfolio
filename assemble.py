@@ -33,7 +33,7 @@ builds = {
         ["app.css", "app.js", "app.js.LEGAL.txt"],
     ),
     "cars": (
-        WORK / "Car-Rental/quickstart/dist",
+        WORK / "Car-Rental/dist",
         [
             "app.css",
             "app.js",

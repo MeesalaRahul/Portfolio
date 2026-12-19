@@ -6,7 +6,7 @@ The portfolio demonstrates Ledger, Tripdesk, Film Shelf and the liver health vis
 
 ## Rebuild the demos
 
-Check out the repositories as adjacent folders named Portfolio, Expense-Tracker, Car-Rental, Movie-Recommendation and Cancer_Detection. Use Node 24 and Python 3.10 or later. Run npm ci and npm run build in Expense-Tracker and in Car-Rental/quickstart. Run python movie.py --build in Movie-Recommendation if the film data has changed.
+Check out the repositories as adjacent folders named Portfolio, Expense-Tracker, Car-Rental, Movie-Recommendation and Cancer_Detection. Use Node 24 and Python 3.10 or later. Run npm ci and npm run build at the root of both Expense-Tracker and Car-Rental. Run python movie.py --build in Movie-Recommendation if the film data has changed.
 
 Run python assemble.py in Portfolio. It builds a static site in dist and checks the links. Copy the generated cars, expenses, films and cohorts directories back to the root after reviewing the build. Use the individual repositories to run the connected servers.
 
