@@ -4,6 +4,7 @@ from pathlib import Path
 import shutil
 import sys
 import json
+import re
 from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parent
@@ -69,8 +70,19 @@ for slug, (src, files) in builds.items():
         )
         assert 'id="model-data"' in html
     bar = '<div style="background:#101723;color:white;padding:9px 5%;font: 15px/1.4 system-ui,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:12px"><a href="../index.html#projects" style="color:white;text-decoration:underline">Rahul’s portfolio</a><span>Interactive demo</span></div>'
+    if slug in {"cars", "expenses"}:
+        destination = re.search(r'href="(https://[a-z0-9.-]+/' + slug + '/)"', page)
+        assert destination, slug
+        # Keep the original browser-only accounts available on their original origin.
+        live = destination.group(1)
+        bar = bar.replace("Interactive demo", f'<a style="color:white" href="{live}">Open connected app</a>')
+        redirect = ("<script>if(location.hostname==='meesalarahul.github.io' && "
+                    "!new URLSearchParams(location.search).has('local'))"
+                    f"location.replace({json.dumps(live)})</script>")
+        html = html.replace("</head>", redirect + "</head>")
+    else:
+        assert page.count(f'href="{rel}"') == 1, f"Missing project link for {slug}"
     (OUT / rel).write_text(html.replace("<body>", "<body>" + bar), encoding="utf8")
-    assert page.count(f'href="{rel}"') == 1, f"Missing project link for {slug}"
 (OUT / "index.html").write_text(page, encoding="utf8")
 
 
